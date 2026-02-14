@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Page Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Create Notice"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:paddingBottom="20dp"/>
+
+        <!-- Notice Type -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Notice Type"
+            android:textStyle="bold"
+            android:paddingTop="8dp"/>
+        <Spinner
+            android:id="@+id/spinnerNoticeType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Title -->
+        <EditText
+            android:id="@+id/etTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter notice title"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"
+            android:background="@android:drawable/edit_text"/>
+
+        <!-- Description -->
+        <EditText
+            android:id="@+id/etDescription"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:hint="Enter detailed description ..."
+            android:layout_marginTop="16dp"
+            android:gravity="top"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text"
+            android:inputType="textMultiLine"/>
+
+        <!-- External Link -->
+        <EditText
+            android:id="@+id/etLink"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="External Link (Optional) https://..."
+            android:layout_marginTop="16dp"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text"/>
+
+        <!-- Target Departments -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Target Departments"
+            android:textStyle="bold"
+            android:paddingTop="16dp"/>
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="4dp">
+
+            <CheckBox
+                android:id="@+id/cbCS"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Computer Science"/>
+
+            <CheckBox
+                android:id="@+id/cbEC"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Electronics"/>
+
+            <CheckBox
+                android:id="@+id/cbME"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mechanical"/>
+
+            <CheckBox
+                android:id="@+id/cbCE"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Civil"/>
+        </LinearLayout>
+
+        <!-- Target Years -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Target Years"
+            android:textStyle="bold"
+            android:paddingTop="16dp"/>
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="4dp">
+            <CheckBox android:id="@+id/cbFY" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FY"/>
+            <CheckBox android:id="@+id/cbSY" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SY"/>
+            <CheckBox android:id="@+id/cbTY" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TY"/>
+        </LinearLayout>
+
+        <!-- Event Yes/No -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="This is an Event?"
+            android:textStyle="bold"
+            android:paddingTop="16dp"/>
+
+        <!-- Hidden checkbox for Kotlin code -->
+        <CheckBox
+            android:id="@+id/cbEvent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"/>
+
+        <RadioGroup
+            android:id="@+id/rgEvent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingTop="4dp">
+            <RadioButton android:id="@+id/rbYes" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Yes"/>
+            <RadioButton android:id="@+id/rbNo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="No"/>
+        </RadioGroup>
+
+        <!-- Publish Button -->
+        <Button
+            android:id="@+id/btnPublish"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Publish Notice"
+            android:textColor="@android:color/white"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#1B365D"/>
+    </LinearLayout>
+</ScrollView>

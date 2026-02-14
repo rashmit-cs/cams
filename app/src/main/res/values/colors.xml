@@ -1,0 +1,12 @@
+<resources>
+
+    <!-- Brand -->
+    <color name="primary">#1B365D</color>
+    <color name="onPrimary">#FFFFFF</color>
+
+    <!-- Background -->
+    <color name="background">#FFFFFF</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="light_gray">#D3D3D3</color>
+
+</resources>
